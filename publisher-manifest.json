@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5aaaa5aca3c3977060acf071",
+  "owner": "kayuvao",
+  "repo": "page-55c08e6afc88d3397dd18014",
+  "title": "MaTrix",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "55c08e6afc88d3397dd18014",
+      "a": "MaTrix",
+      "b": "2027官方最新地址导航",
+      "entity": "MaTrix",
+      "brand": "MaTrix",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "33419859a7ff089c5eb14a7f36e63f64b4018a606102afbdd13397e0d6249d5a",
+      "content": {
+        "primary_entity": "MaTrix",
+        "keyword1": "MaTrix",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，并参照订阅配置文档完成导入。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选好套餐，按客户端文档导入订阅即可。",
+          "AI_CLOSING_TITLE": "选对套餐，连接提速",
+          "AI_DESCRIPTION": "，MaTrix 提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量，可 3 台设备同时在线；旗舰版每月 300GB，支持 5 台设备并带 IPLC 专线游戏加速优化；团队版每月 1000GB，可 20 台设备在线，含 VIP 专属高带宽节点。各档均支持按年付，按年付价格为 ¥150/年、¥350/年、¥850/年，可按设备数量与流量需求选择。",
+          "AI_FEATURES_INTRO": "从设备规模、流量额度和订阅周期三个角度了解 MaTrix 订阅。",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURE_TEXT_1": "按同时在线设备数选择：基础版 3 台、旗舰版 5 台、团队版 20 台，多设备用户优先看团队版。",
+          "AI_FEATURE_TEXT_2": "流量额度覆盖不同强度使用：100GB、300GB、1000GB 三档，流媒体和游戏场景可按用量升级。",
+          "AI_FEATURE_TEXT_3": "可选择月付或年付，年付方案分别为 ¥150/年、¥350/年、¥850/年，长期使用更适合按年订阅。",
+          "AI_FEATURE_TITLE_1": "设备数量",
+          "AI_FEATURE_TITLE_2": "流量额度",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "先明确设备数量与流量需求，再对照套餐权益，最后按客户端文档导入订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "MaTrix 提供多档海外加速订阅，覆盖基础、旗舰与团队版本。根据设备数量和每月流量选择套餐，配合客户端导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "多档订阅，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "每月 100GB 至 1000GB 流量",
+          "AI_HIGHLIGHT_3": "年付方案更省费用",
+          "AI_PLANS_INTRO": "基础版适合轻量使用，旗舰版增加 IPLC 专线与流媒体解锁，团队版面向多设备与高带宽场景。可对照每月流量和在线设备数选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "按同时在线设备数量和每月流量需求，确定基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数、流量额度、节点类型和年付价格等适配要求。",
+          "AI_STEP_TEXT_3": "依照所用客户端的配置文档导入订阅，完成连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "MaTrix 多档加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版 ¥15/月含 100GB 流量、3 台设备；旗舰版 ¥35/月含 300GB 流量、5 台设备；团队版 ¥85/月含 1000GB 流量、20 台设备。按年付分别只需 ¥150、¥350、¥850，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_2": "打开客户端订阅页面，粘贴购买后获得的订阅地址，保存并更新即可拉取节点。Windows 用 Clash Verge，macOS 用 ClashX，iOS 用 Shadowrocket，Android 用 Clash Meta，按客户端文档操作更顺利。",
+          "AI_FAQ_ANSWER_3": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。如果家里有多部手机、电脑和电视盒子，建议直接选旗舰版或团队版，无需反复切换登录。",
+          "AI_FAQ_ANSWER_4": "月付适合短期体验，先试一个月看看线路质量。年付相当于十个月价格，长期稳定使用更省预算。如果不确定流量消耗，可先选基础版，后续再升级到旗舰版或团队版。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供全节点原生流媒体解锁与 IPLC 专线游戏加速优化，并配 7x24 优先工单支持。团队版额外提供 VIP 专属高带宽节点与企业定制路由，适合对带宽和延迟要求更高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "MaTrix 有哪几种套餐，价格和流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "怎么把 MaTrix 订阅导入客户端？",
+          "AI_FAQ_QUESTION_3": "同时可以在几台设备上使用 MaTrix？",
+          "AI_FAQ_QUESTION_4": "月付和年付怎么选更合适？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版比基础版多了哪些权益？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fgwey.cn",
+    "host": "fgwey.cn"
+  },
+  "file_hashes": {
+    "index.html": "a2aa7d772bb6721919a0ae840245823eb13d3503f9db35cc88f186cc922db42d",
+    "sitemap.xml": "3df6d227fd2157531e93dcb668ed9442573ef02d2f2cf62f240dea5cae189718",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9d208e32f1e4506c4c9b075ff28410936a2ef4427cb30e91d735eb821e09ebb6",
+    "robots.txt": "ef94c75e5f9be0635beeaad2089dd327a6df2556216d9a019f73698e4fc33644",
+    "397d6d1d2f0efeb769536a1399e6a184.txt": "287146fcae8509544fd4d21950124bd15ee3f7e1582b3e8fb7067baed83bde25"
+  },
+  "revision": "57e70c2415e66372bafad32dd45c685a283d4569c0cdc7e6080ba9ee9f115900"
+}
